@@ -1,4 +1,4 @@
-Welcome to the pinto wiki!
+Welcome to the CLJS Bean wiki!
 
 1. Update `CHANGELOG.md`
 1. Update `project.clj` with release number
